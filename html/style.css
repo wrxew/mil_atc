@@ -1,0 +1,104 @@
+body {
+    margin: 0;
+    background: transparent;
+    overflow: hidden;
+}
+
+#radar {
+    position: fixed;              /* 🔒 Fijo */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;         /* No interactivo */
+}
+
+canvas {
+    background: radial-gradient(circle, #0b1d12, #000);
+    border: 3px solid #00ff88;
+    border-radius: 0%;
+}
+
+#radar-wrapper {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+#atc-panel {
+    position: fixed;
+    top: 50%;
+    right: -650px;
+    transform: translateY(-50%);
+    
+    width: 280px;
+    height: 520px;
+
+    background: rgba(0, 0, 0, 0.78);
+    border: 1px solid rgba(0,255,136,0.6);
+    font-family: monospace;
+    color: white;
+    overflow-y: auto;
+    z-index: 999;
+}
+
+.atc-header {
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+    background: rgba(0,255,136,0.12);
+    border-bottom: 1px solid rgba(0,255,136,0.4);
+}
+
+
+.atc-header {
+    padding: 8px;
+    text-align: center;
+    font-weight: bold;
+    background: rgba(255,255,255,0.1);
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.aircraft-item {
+    padding: 6px 8px;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    cursor: default;
+}
+
+.aircraft-item:hover {
+    background: rgba(255,255,255,0.08);
+}
+
+.aircraft-plate {
+    font-weight: bold;
+}
+
+.aircraft-info {
+    font-size: 11px;
+    opacity: 0.85;
+}
+
+#atc-status-bar {
+    width: 100%;
+    height: 28px;
+    background: rgba(0, 0, 0, 0.85);
+    border-bottom: 1px solid rgba(0,255,136,0.4);
+
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 0 12px;
+
+    font-family: monospace;
+    font-size: 12px;
+    color: #00ff88;
+
+    position: absolute;
+    top: 0.0005;
+    left: 0;
+    z-index: 10;
+}
+
+#atc-status-bar span {
+    white-space: nowrap;
+}
